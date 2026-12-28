@@ -1,0 +1,29 @@
+Requests = COUNTROWS(Rides)
+
+Completed = CALCULATE([Requests], KEEPFILTERS(Rides[status] = "Completed"))
+
+Lost = [Requests] - [Completed]
+
+Completion rate = DIVIDE([Completed], [Requests])
+
+Booking value = CALCULATE(SUM(Rides[fare]), KEEPFILTERS(Rides[status] = "Completed"))
+
+Value share = DIVIDE([Booking value], CALCULATE([Booking value], ALLSELECTED(Rides[vehicle])))
+
+Distance km = CALCULATE(SUM(Rides[km]), KEEPFILTERS(Rides[status] = "Completed"))
+
+Average km = DIVIDE([Distance km], [Completed])
+
+Rider score = CALCULATE(AVERAGE(Rides[rider_rating]), Rides[status]="Completed")
+
+Driver score = CALCULATE(AVERAGE(Rides[driver_rating]), Rides[status]="Completed")
+
+Cancelled = CALCULATE([Requests], KEEPFILTERS(Rides[status] IN {"Cancelled by Driver", "Cancelled by Customer"}))
+
+Active riders = CALCULATE(DISTINCTCOUNT(Rides[rider]), KEEPFILTERS(Rides[status]="Completed"))
+
+One ride = COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] = 1))
+
+Two rides = COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] = 2))
+
+Regular riders = COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] >= 3))

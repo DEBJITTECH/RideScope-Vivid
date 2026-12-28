@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="12,000 synthetic requests. December leads with 728 completions.">
+<rect width="1000" height="320" rx="20" fill="#12243d"/>
+<g font-family="Segoe UI, sans-serif" fill="white">
+<text x="35" y="61" font-size="37" font-weight="bold">Ride<tspan fill="#61ebcb">Scope</tspan></text>
+<text x="37" y="95" font-size="13" letter-spacing="2" fill="#bed4e9">2025   /   SYNTHETIC DEMO</text>
+<text x="35" y="169" font-size="43" font-weight="bold">67.5%</text>
+<text x="37" y="196" font-size="17" fill="#bed4e9">Completion rate</text>
+<text x="37" y="264" font-size="18" fill="#61ebcb">8,104 of 12,000 requests</text>
+<rect x="325" y="20" width="655" height="280" rx="16" fill="#f4f7fc"/>
+<text x="355" y="58" font-weight="bold" font-size="19" fill="#132a45">Completed rides by month</text>
+<g fill="#233c59" text-anchor="middle" font-size="14">
+<rect x="357" y="110" width="31" height="137" rx="4" fill="#5354d6"/><text x="372" y="102">685</text><text x="372" y="274">Jan</text>
+<rect x="407" y="124.6" width="31" height="122.4" rx="4" fill="#5354d6"/><text x="422" y="116.6">612</text><text x="422" y="274">Feb</text>
+<rect x="457" y="112.80000000000001" width="31" height="134.2" rx="4" fill="#5354d6"/><text x="472" y="104.80000000000001">671</text><text x="472" y="274">Mar</text>
+<rect x="507" y="111.80000000000001" width="31" height="135.2" rx="4" fill="#5354d6"/><text x="522" y="103.80000000000001">676</text><text x="522" y="274">Apr</text>
+<rect x="557" y="112.4" width="31" height="134.6" rx="4" fill="#5354d6"/><text x="572" y="104.4">673</text><text x="572" y="274">May</text>
+<rect x="607" y="120.2" width="31" height="126.8" rx="4" fill="#5354d6"/><text x="622" y="112.2">634</text><text x="622" y="274">Jun</text>
+<rect x="657" y="107" width="31" height="140" rx="4" fill="#5354d6"/><text x="672" y="99">700</text><text x="672" y="274">Jul</text>
+<rect x="707" y="112.80000000000001" width="31" height="134.2" rx="4" fill="#5354d6"/><text x="722" y="104.80000000000001">671</text><text x="722" y="274">Aug</text>
+<rect x="757" y="108.4" width="31" height="138.6" rx="4" fill="#5354d6"/><text x="772" y="100.4">693</text><text x="772" y="274">Sep</text>
+<rect x="807" y="112.19999999999999" width="31" height="134.8" rx="4" fill="#5354d6"/><text x="822" y="104.19999999999999">674</text><text x="822" y="274">Oct</text>
+<rect x="857" y="109.6" width="31" height="137.4" rx="4" fill="#5354d6"/><text x="872" y="101.6">687</text><text x="872" y="274">Nov</text>
+<rect x="907" y="101.4" width="31" height="145.6" rx="4" fill="#008878"/><text x="922" y="93.4">728</text><text x="922" y="274">Dec</text>
+</g></g></svg>

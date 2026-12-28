@@ -1,0 +1,742 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Rides\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "ab897572-342f-4626-b6a1-b948b00260b6",
+        "fromColumn": "ride_date",
+        "fromTable": "Rides",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_b423d541-bb4b-446a-bc85-57cfed49a7dc"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Rides",
+        "columns": [
+          {
+            "name": "ride_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "f987dcfd-26d6-47c1-887e-c75fd2d5c059",
+            "sourceColumn": "ride_id",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ride_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "34b99853-f500-4396-b160-423284279e6e",
+            "sourceColumn": "ride_date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_b423d541-bb4b-446a-bc85-57cfed49a7dc"
+                },
+                "isDefault": true,
+                "relationship": "ab897572-342f-4626-b6a1-b948b00260b6"
+              }
+            ]
+          },
+          {
+            "name": "month",
+            "dataType": "string",
+            "lineageTag": "61ebe713-4d5d-4a82-a51f-e43d4864a507",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter",
+            "dataType": "string",
+            "lineageTag": "8f250fb8-a2de-49c9-8cb5-1f6de661ebb3",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday",
+            "dataType": "string",
+            "lineageTag": "89eb851b-ed03-433e-8a0f-88918b1910f2",
+            "sourceColumn": "weekday",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hour",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "cd9abb3b-ffc7-475a-a944-9587a1e3d234",
+            "sourceColumn": "hour",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "lineageTag": "70f29b30-a1bf-4b3c-991d-845cf5b4ece7",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rider",
+            "dataType": "string",
+            "lineageTag": "ef3ef4a3-f2ce-4dbb-967f-5227e3c19fce",
+            "sourceColumn": "rider",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "vehicle",
+            "dataType": "string",
+            "lineageTag": "6df1eac8-9c95-448b-9246-13ab82cb9977",
+            "sourceColumn": "vehicle",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pickup",
+            "dataType": "string",
+            "lineageTag": "f4323fdd-ddf6-4ce2-ac5b-826488d2743c",
+            "sourceColumn": "pickup",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "destination",
+            "dataType": "string",
+            "lineageTag": "29057023-ef8b-4985-bee0-ad0506f84e29",
+            "sourceColumn": "destination",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reason",
+            "dataType": "string",
+            "lineageTag": "67a15dd5-32aa-437e-8a68-111272756c3c",
+            "sourceColumn": "reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fare",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "78bd3153-b4a5-4e22-9bf2-77959d883d3e",
+            "sourceColumn": "fare",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "km",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "186b8aa5-f15e-458f-8880-22e7b5b21726",
+            "sourceColumn": "km",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "driver_rating",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "f28ae162-0fa6-4e3c-b913-9348748ba326",
+            "sourceColumn": "driver_rating",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "rider_rating",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "c2cd8928-5161-4105-a4af-08adcb576735",
+            "sourceColumn": "rider_rating",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "payment",
+            "dataType": "string",
+            "lineageTag": "79565349-9c5a-4da9-a9db-d4906629c2d3",
+            "sourceColumn": "payment",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "be515f66-6147-4afa-8303-6865fad9efde",
+        "measures": [
+          {
+            "name": "Requests",
+            "expression": "COUNTROWS(Rides)",
+            "formatString": "#,0",
+            "lineageTag": "0de19a2f-7baf-41ac-887a-3be0e9a8eb8e"
+          },
+          {
+            "name": "Completed",
+            "expression": "CALCULATE([Requests], KEEPFILTERS(Rides[status] = \"Completed\"))",
+            "formatString": "#,0",
+            "lineageTag": "ca073ee0-1bce-4161-a599-a1616acaf23e"
+          },
+          {
+            "name": "Lost",
+            "expression": "[Requests] - [Completed]",
+            "formatString": "#,0",
+            "lineageTag": "5e207135-7402-4753-b8e1-91562f678f0b"
+          },
+          {
+            "name": "Completion rate",
+            "expression": "DIVIDE([Completed], [Requests])",
+            "formatString": "0.0%",
+            "lineageTag": "f4425081-50cc-4d83-96d3-845cbaca1ce6"
+          },
+          {
+            "name": "Booking value",
+            "expression": "CALCULATE(SUM(Rides[fare]), KEEPFILTERS(Rides[status] = \"Completed\"))",
+            "formatString": "\u20b9#,0",
+            "lineageTag": "7154358c-97bc-465a-9dbb-b87f41541751"
+          },
+          {
+            "name": "Value share",
+            "expression": "DIVIDE([Booking value], CALCULATE([Booking value], ALLSELECTED(Rides[vehicle])))",
+            "formatString": "0.0%",
+            "lineageTag": "4c96014e-3918-49a6-9ca5-0e7d1692ace2"
+          },
+          {
+            "name": "Distance km",
+            "expression": "CALCULATE(SUM(Rides[km]), KEEPFILTERS(Rides[status] = \"Completed\"))",
+            "formatString": "#,0.00",
+            "lineageTag": "0c416555-5943-4ce4-b681-1a05babb1f82"
+          },
+          {
+            "name": "Average km",
+            "expression": "DIVIDE([Distance km], [Completed])",
+            "formatString": "#,0.00",
+            "lineageTag": "50ea0d9f-ed25-4ab8-818d-b427407aa04f"
+          },
+          {
+            "name": "Rider score",
+            "expression": "CALCULATE(AVERAGE(Rides[rider_rating]), Rides[status]=\"Completed\")",
+            "formatString": "#,0.00",
+            "lineageTag": "c7cd9b5c-6a06-47c5-9c7a-699c9f990d72"
+          },
+          {
+            "name": "Driver score",
+            "expression": "CALCULATE(AVERAGE(Rides[driver_rating]), Rides[status]=\"Completed\")",
+            "formatString": "#,0.00",
+            "lineageTag": "a17bbe40-7c28-403d-9002-9177ff57df6b"
+          },
+          {
+            "name": "Cancelled",
+            "expression": "CALCULATE([Requests], KEEPFILTERS(Rides[status] IN {\"Cancelled by Driver\", \"Cancelled by Customer\"}))",
+            "formatString": "#,0",
+            "lineageTag": "47e3ccec-4341-4c05-a769-b2db1389b884"
+          },
+          {
+            "name": "Active riders",
+            "expression": "CALCULATE(DISTINCTCOUNT(Rides[rider]), KEEPFILTERS(Rides[status]=\"Completed\"))",
+            "formatString": "#,0",
+            "lineageTag": "87104fb3-6cc7-458c-860b-a6f80771840f"
+          },
+          {
+            "name": "One ride",
+            "expression": "COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "b7713b0c-830d-460f-8fd2-33202fcb2087"
+          },
+          {
+            "name": "Two rides",
+            "expression": "COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] = 2))",
+            "formatString": "#,0",
+            "lineageTag": "dd639b45-b1ba-4b0e-b938-77573a27e021"
+          },
+          {
+            "name": "Regular riders",
+            "expression": "COUNTROWS(FILTER(VALUES(Rides[rider]), [Completed] >= 3))",
+            "formatString": "#,0",
+            "lineageTag": "877b9c83-207a-4aac-a56f-8e0d0748e36a"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Rides",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(File.Contents(\"LOCAL_CSV_PATH\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"ride_id\", Int64.Type}, {\"ride_date\", type date}, {\"month\", type text}, {\"quarter\", type text}, {\"weekday\", type text}, {\"hour\", Int64.Type}, {\"status\", type text}, {\"rider\", type text}, {\"vehicle\", type text}, {\"pickup\", type text}, {\"destination\", type text}, {\"reason\", type text}, {\"fare\", type number}, {\"km\", type number}, {\"driver_rating\", type number}, {\"rider_rating\", type number}, {\"payment\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_51d2ea12-5f5b-4c7d-9a25-f5b41d0fafce",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "7739be3b-ca8c-4570-87d7-161df1b3d777",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "18ec9cdc-68c9-4562-8e45-91be6a30c5b6",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "fde05485-94b3-4b4d-a5b7-56297eaa0099",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "5f0914fe-9076-4285-b2f5-4b52442e6a7a",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "a8b3f95a-1bc4-4ae5-aeb1-a40ce05d242b",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "1982e15d-440a-4784-b29f-25c1fd48429b",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "1bd1c342-1cee-439b-96ef-0b22b97b3f8d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "fb337ced-71be-4511-aa0d-4ea46a0c1240",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "6ceb7c37-c2fa-455d-8691-7a36df738b12",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "02c93644-0a01-413e-a7ac-7a77b3b6af6a",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "68bbc4b3-5085-46f3-ba54-4723c3e7ca4a",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "7e7ed111-9850-4d4f-8450-60afc1c0b66d"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "2f3bb2b1-e96c-4a51-a898-1a2b652e963b",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_51d2ea12-5f5b-4c7d-9a25-f5b41d0fafce",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_b423d541-bb4b-446a-bc85-57cfed49a7dc",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "c2ec024d-7894-4cff-a908-27299dae7d35",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "558cf1e9-4260-4f15-a98c-09337837058c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "213eb140-041d-4da6-ace6-cc38aa75fd3c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "38f527f9-f2b1-412b-9189-751e5b768992",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "26a13b84-de4a-471b-a2d9-1510e62b6080",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "f3b28d1b-1bac-460f-84ce-f4a9d61954df",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "bd78ce40-4794-4a8b-bff0-f354c0b688e9",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "da0406a7-f07f-42c1-9ba3-73b208fb6a5d",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "e494914f-2024-45b6-b399-61528c5be824",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "9d512e1f-ecb9-4603-9c39-c1e0f9021c6f",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "4b174d24-c848-4f50-9098-3c8a1ed96866",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "9e0d0b82-77c6-4b0c-b99a-f56fa2a60100"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "3b3059da-7e7a-4d4e-b41b-e18f44c1a5a8",
+        "partitions": [
+          {
+            "name": "LocalDateTable_b423d541-bb4b-446a-bc85-57cfed49a7dc",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('Rides'[ride_date])), 1, 1), Date(Year(MAX('Rides'[ride_date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      }
+    ]
+  }
+}
